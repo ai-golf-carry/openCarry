@@ -1,187 +1,151 @@
 [
     {
         "title": "\uace8\ud504\uc601\uc0c1(\ucd5c\uc2e0\uc21c)",
-        "subTitle": "(20)",
+        "subTitle": "(16)",
         "videoList": [
             {
-                "channelId": "UCNFrFT2Elbx6UiDPYyfR9Jw",
-                "channelTitle": "\uadf8\ub9b0\uc2a4\ucf00\uce58(GreenSketch)",
-                "title": "\uce69\uc0f7\uc5d0\uc11c \uc190\ubaa9 \uc4f0\uba74 \ub4a4\ub545 \ub0a9\ub2c8\ub2e4 #\uace8\ud504 #\uace8\ud504\ub808\uc2a8 #\uce69\uc0f7",
-                "thumbnails": "https://i.ytimg.com/vi/hN3YHpcYm2E/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/e9jK0o3IExRIq4q-TqMw36N-hmirsiTHo1-KjDRPfYpjsrdoXgEHtGM1EPDYCI9gUpl4QIenUA=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "hN3YHpcYm2E",
-                "publish": "2026-12-28T03:00:31Z"
-            },
-            {
-                "channelId": "UCfkHMkxmluCfreij7uv1ycA",
-                "channelTitle": "\ubc09\uc9c0\uc54a\uc740 \uace8\ud504\ub9cc\ub7a9 \uace0\uc21c\uc774",
-                "title": "\uba38\ub9ac\uc62c\ub9ac\ub294 \ub0a0 \uc6d0\uc628\ud560\uae4c\ubd10 \uac71\uc815\ud558\ub358 \uce5c\uad6c.. #\ud55c\ub7c9\uace8\ud504 #\uace8\ud504 #golf #\u30b4\u30eb\u30d5",
-                "thumbnails": "https://i.ytimg.com/vi/v1Ap6poXOb8/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/crmmFHBmyQ-Nbil3aP6fchYbGXitEdeMEzSsHM63VtpO3oEz0TrmfIfSKDkSlM5OFqNxiBBb3D0=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "v1Ap6poXOb8",
-                "publish": "2026-12-28T03:00:18Z"
-            },
-            {
-                "channelId": "UC_wmozZ-vqn15BOmdNL9eFg",
-                "channelTitle": "\uacf5\uce58\ub294\uba85\ud6c8\uc774",
-                "title": "\uba85\ud6c8\uc774 \ud37c\ud305\uc73c\ub85c 20\uc2b9 \ud504\ub85c\ub97c \uae34\uc7a5\uc2dc\ud0a8 \ud55c \ubc29",
-                "thumbnails": "https://i.ytimg.com/vi/BAiH2632Nno/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/1_E-fQZbIn5basBCNQFpDWC9XYI2E0Qb6oRSCesMPDCyPk60-DQPi-mbtSCRukIbUv_Mu5c-dg=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "BAiH2632Nno",
-                "publish": "2026-12-28T03:00:33Z"
-            },
-            {
-                "channelId": "UCnBNfIX7VNW9zmEBoV0oc8A",
-                "channelTitle": "\uace8\ud504\ucc9c\uc7ac\uc624\uc138\uc778",
-                "title": "\uac04\uc9c0\uc624\ube44 #\ud578\ub514\ub2e8\uc18d\ubc18 #\uace8\ud504",
-                "thumbnails": "https://i.ytimg.com/vi/Nl6vE1o-jPI/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/InblvM_0owCqZP5fPIdD7UI8BpNC3SZNa3yPecB8eZhA38Se9-dZaEdTTCRorHhGxO5tfo6bMQ=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "Nl6vE1o-jPI",
-                "publish": "2026-12-28T02:58:10Z"
-            },
-            {
-                "channelId": "UCpO-qy7g5TgcbDVh45KYjng",
-                "channelTitle": "PowerSwing",
-                "title": "\uc644\uc804 \ub611\ubc14\ub85c 3\ub2e8 \uc0c1\uc2b9 #driver #\uace8\ud504",
-                "thumbnails": "https://i.ytimg.com/vi/gcV1ADlzxJU/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/xbNZkzgTVudq0fM1doDCi2l1Wkh4cfkopYPpvLHF3NUvRY0I0jXvTgFt_rJmLFrUeVWxpmMrMA=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "gcV1ADlzxJU",
-                "publish": "2026-12-28T02:30:31Z"
-            },
-            {
-                "channelId": "UCTnef_E7jXVhUANP8M3OThQ",
-                "channelTitle": "\uace8\ud504\uc758\ubc1c\uacac",
-                "title": "\uaca8\uc6b8 \uace8\ud504, \ubaa8\ub974\uace0 \uac00\uba74 \ubc8c\ud0c0 \uba39\ub294 \uc0c1\ud669\ub4e4",
-                "thumbnails": "https://i.ytimg.com/vi/bSJ1qL5BRC0/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/qg4D5r-p8xlcVfVmlmj7WXPaR60vI3oqgqowb1WzPlYH7MFzO4YxqfdQcdiAzBDYYnTe8RasnRc=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "bSJ1qL5BRC0",
-                "publish": "2026-12-28T02:26:59Z"
-            },
-            {
-                "channelId": "UCZ7wKeemtoT-7A461JRM6nw",
-                "channelTitle": "\uc6d0\uc0f7\uc628\ub9ac",
-                "title": "\ubc99\ucee4\uc138\uc774\ube0c #\uace8\ud504 #\ubc99\ucee4\uc0f7 #\ucee8\uc2dc\ub4dc #golf",
-                "thumbnails": "https://i.ytimg.com/vi/aijaa9PTfQc/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/j5OxxZCU3EYwURGhiM63RLaFLWPQ9DccTXwXPlc2dLZpwkaEqhqimZoFMQcfGIrriwUQ5q2imA=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "aijaa9PTfQc",
-                "publish": "2026-12-28T02:20:27Z"
-            },
-            {
-                "channelId": "UCfZkFiEKD1C1Pz1o_kqX8Lg",
-                "channelTitle": "\ubc00\ub9ac\uc5b8\uc0f7\uace8\ud504",
-                "title": "\uadf8\ub9b0\uc774 \ubcf4\uc774\uc9c0\ub3c4 \uc54a\ub294 \uac70\ub9ac, \uba54\uc774\uc800\ub97c \ub178\ub9ac\ub294 4\ubc88 \uc544\uc774\uc5b8 #shorts",
-                "thumbnails": "https://i.ytimg.com/vi/qrxS9DZjc5Y/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/DqnPxbskcWYLTg0l05u-UJWqn2ljFn2E5i_oMMFyymZQuYhmiFK8WZyLP9n1qf9MmJT2r1zVP_M=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "qrxS9DZjc5Y",
-                "publish": "2026-12-28T02:15:04Z"
-            },
-            {
-                "channelId": "UCiiemwvkWCwFYGo4fQXvqxA",
-                "channelTitle": "\uace8\ud504\uc9c1\uad00",
-                "title": "\ub358\uc838\uc9c0\ub824\uba74. #\uc1a1\uac00\uc740 \ud504\ub85c \ub4dc\ub77c\uc774\ubc84 \ud2f0 \uc0f7. #\uace8\ud504 #golf (\uad6c\ub3c5\uc740 \uc88b\uc544\uc694)",
-                "thumbnails": "https://i.ytimg.com/vi/gEQMqqes4uc/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/VKqzxBnnMWjoXFnV7XzJSORmNuFK-hBZz72Skg4o40EKzNM_V0BMmejUs1o6ZL3fofXDZnHyJRQ=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "gEQMqqes4uc",
-                "publish": "2026-12-28T02:00:38Z"
-            },
-            {
-                "channelId": "UCYPdyfXy1tqI07AuTWe0Lgg",
-                "channelTitle": "\ubc15\uc81c\uc6d0 \uace8\ud504\uc544\uce74\ub370\ubbf8",
-                "title": "100 vs 160 #\uace8\ud504 #\uace8\ud504\uc1fc\uce20 #\uace8\ud504\ub808\uc2a8 #\uace8\ud504\uc5f0\uc2b5 #\uace8\ud504\uc2a4\uc719",
-                "thumbnails": "https://i.ytimg.com/vi/4lqPzEQOndE/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/HuvUv60n_zHLtFVwbBnxoBnkP-fy7bt6aXDW1SAWtHasZEexxsrOthWfH68zPUgCgcsgAOco=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "4lqPzEQOndE",
-                "publish": "2026-12-28T02:00:39Z"
-            },
-            {
-                "channelId": "UC0sofK0o9srBYeRmCNZa4BQ",
-                "channelTitle": "\uae40\uc740\uc6b0\uc758 \uc544\uc774\ub7ec\ube0c\uace8\ud504 & \ud30c\ud06c\uace8\ud504TV",
-                "title": "\uc911\uad6d \ud558\uc774\ub09c \ubbf8\uc158\ud790\uc2a4\uc5d0\ub3c4 \ud30c\ud06c\uace8\ud504\uc7a5\uc774 \uc0dd\uacbc\ub2e4! \ub300\ud68c\uc804 \uc5f0\uc2b5 \ub77c\uc6b4\ub4dc",
-                "thumbnails": "https://i.ytimg.com/vi/NkNB1LABcy0/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/PS4AmrqmHuoR9VDOpvL4xZL23ylb9cxcooU2WJvTAsV72z-VUOkD7zDexJPXnhwE8r1Xi_F5=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "NkNB1LABcy0",
-                "publish": "2026-12-28T02:01:15Z"
+                "channelId": "UCPPmJL751aACEp8efhB22RA",
+                "channelTitle": "\ubc84\ub514\ubc84\ub514\uace8\ud504 | BDBD Golf",
+                "title": "\uc190\uc73c\ub85c \ub4e4\uc9c0 \ub9c8\uc138\uc694 | 3D 4\ub2e8\uacc4\ub85c \ubcf4\ub294 \ud504\ub85c \ubc31\uc2a4\uc719 \uc21c\uc11c",
+                "thumbnails": "https://i.ytimg.com/vi/JrNUWLAypzQ/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/xxJOvQL5irw-KLYkm6YH0xYBracZQCyLpljtMI6ILZHkMEtGvTn_iRWEpsVvjvVO03k5i8ztFw=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "JrNUWLAypzQ",
+                "publish": "2026-12-29T05:02:34Z"
             },
             {
                 "channelId": "UCJiYoLar7YdqQ-lWVc3MBkQ",
                 "channelTitle": "\uace8\ud504\ud55c\uc785",
-                "title": "\ub85c\ub9ac \ub9e4\ud0ac\ub85c\uc774 \ud300\uc758 \ud640\uc778\uc6d0\uae09 \uc0f7, \ub300\ud55c\ubbfc\uad6d \uae40\uc2dc\uc6b0\uac00 9.8m \ud37c\ud2b8\ub85c \uc751\uc218 #\uace8\ud504 #golfswing #\uae40\uc2dc\uc6b0",
-                "thumbnails": "https://i.ytimg.com/vi/KXndlrjCb-g/mqdefault.jpg",
+                "title": "\ud640\uc774 \uc544\ub2c8\ub77c \uacbd\uc0ac\ub97c \ub178\ub838\ub2e4, \ubca0\uc2a4\ud2b8\uc0f7 1\uc704 #\uace8\ud504 #golfswing #\ud0c0\uc774\uac70\uc6b0\uc988",
+                "thumbnails": "https://i.ytimg.com/vi/bKjJGAFf0Qg/mqdefault.jpg",
                 "profileUrl": "https://yt3.ggpht.com/9bXrEjtNKmzeyXVZC9QeqQOBmDsLwYwKZCTVEiVRjsSbspkmFXqdbh6K6orv9UonQTyckRH2w4w=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "KXndlrjCb-g",
-                "publish": "2026-12-28T02:00:10Z"
+                "videoId": "bKjJGAFf0Qg",
+                "publish": "2026-12-29T05:00:13Z"
             },
             {
-                "channelId": "UCj7CowTnvxTQq1pSO9utIJA",
-                "channelTitle": "\ud55c\ub7c9\uace8\ud504",
-                "title": "\ub4dc\ub77c\uc774\ubc84 \ubcfc\ub4a4100\ud37c #\uace8\ud504 #\ube44\uac70\ub9ac #\ubcfc\uc2a4\ud53c\ub4dc #\ubcfc\uc2a4\ud53c\ub4dc #golf #\uc7a5\ud0c0 #\ud398\ub8e8\uac00 #\uc2a4\uc719",
-                "thumbnails": "https://i.ytimg.com/vi/pGqvsrE2EIs/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/jch_vnw-C41ak57y1_9Vm-YYWmZksmVBuekY_cVchtRHs1QubHcapY7nMuxVx-UqkulA9YTP=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "pGqvsrE2EIs",
-                "publish": "2026-12-28T01:57:42Z"
+                "channelId": "UCZ7wKeemtoT-7A461JRM6nw",
+                "channelTitle": "\uc6d0\uc0f7\uc628\ub9ac",
+                "title": "\uc6b4\ube68\ub3c4 \uace8\ud504 #\uace8\ud504 #\ub7ed\ud0a4 #\ud37c\ud305 #golf",
+                "thumbnails": "https://i.ytimg.com/vi/jH2xxBO664M/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/j5OxxZCU3EYwURGhiM63RLaFLWPQ9DccTXwXPlc2dLZpwkaEqhqimZoFMQcfGIrriwUQ5q2imA=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "jH2xxBO664M",
+                "publish": "2026-12-29T04:25:31Z"
             },
             {
-                "channelId": "UCPBpYq9X4msQBZUhZUuiqNA",
-                "channelTitle": "\uc9c4\uc2ec\uace8\ud37c\uc2dc\ub77c\uc21c\uc774",
-                "title": "\uace8\ud504 \ub0b4\uae30\ud560 \ub54c \uc774\uac70 \ud558\ub098 \uac00\uc838\uac00\uc138\uc694\u314b\u314b \uc0c1\ub300\ubc29\uc774 \uc54c\uc544\uc11c \ud798\uc774 \ub4e4\uc5b4\uac11\ub2c8\ub2e4",
-                "thumbnails": "https://i.ytimg.com/vi/uh_DB0ouNvM/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/OUOiJnOZXZxMwLhcyHcSmJTCUicdK-uqpFvKf4RqpUGWDoVTMqgX6Y3ju3G21WmnEF_gMMWdGA=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "uh_DB0ouNvM",
-                "publish": "2026-12-28T01:56:21Z"
+                "channelId": "UCSd7kzI-GFsHXaxFKxPrjUw",
+                "channelTitle": "\uace8\ud504 \ud574\ubd80\uc2e4",
+                "title": "\ud5c8\ub9ac \ub3cc\ub9ac\uc9c0 \ub9c8\uc138\uc694! \ud504\ub85c\uac00 \uc9c4\uc9dc \ub3cc\ub9ac\ub294 \ub450 \uacf3",
+                "thumbnails": "https://i.ytimg.com/vi/hLYU34RM-Wk/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/QN7TXv6zN5efkIPEGA94YF--VOprecegDbg1BiK_0reA-qRU2c9BzzDE9zj_z1eTs3FZlxsm=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "hLYU34RM-Wk",
+                "publish": "2026-12-29T04:00:24Z"
             },
             {
-                "channelId": "UCfWs7uIvjAL-1YHWbUXw9Ig",
-                "channelTitle": "\uc2e0\uc601",
-                "title": "\uc9e7\uc740 \ud37c\ud2b8, \ubc31\uc2a4\uc719\uc774 \uae38\uba74 \ube57\ub098\uac11\ub2c8\ub2e4 | 30\ucd08 \uace8\ud504 #shorts #\uace8\ud504\ub808\uc2a8 #\ud37c\ud305",
-                "thumbnails": "https://i.ytimg.com/vi/JtuCNmKYwyo/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/ytc/AIdro_nsFLr-m14vv6b52A3Yh-Bz-Av9aPZ5VnekGVcSMdg=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "JtuCNmKYwyo",
-                "publish": "2026-12-28T01:57:17Z"
+                "channelId": "UC50X8q20IV159Ly6dO4VViw",
+                "channelTitle": "\uc694\uc998\uace8\ud504",
+                "title": "\ub4a4\ub545 \uc5c6\uc560\ub294 \ubc95, \ucc9c\ucc9c\ud788 \ud55c \ubc88 \ub530\ub77c \ud558\uace0 \uccd0\ub77c",
+                "thumbnails": "https://i.ytimg.com/vi/bdz61pMhAVI/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/uGO748gO8pDZdrXoIgjhpZQymQmnlmwL8MjGxu09bgJvvpbMBH1MsdojrYV3Ls-ToMIRjMiZKQ=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "bdz61pMhAVI",
+                "publish": "2026-12-29T03:45:30Z"
             },
             {
-                "channelId": "UCdMQu2vG4ycMi-bhY0z2Mzw",
-                "channelTitle": "\ube45\uc2a4\uace8\ud504\uc11c\ucd08",
-                "title": "2027 \uc2e0\ud615 \ub4dc\ub77c\uc774\ubc84 \uc9c0\uac01\ubcc0\ub3d9 \ucd1d\uc815\ub9ac \u2014 &#39;1\ub144 \uc2e0\uc0c1 \uacf5\uc2dd&#39; \ubd95\uad34, \ud14c\uc77c\ub7ec\uba54\uc774\ub4dc\u00b7\ud551 G450\u00b7\uce98\ub7ec\uc6e8\uc774\u00b7\ucf54\ube0c\ub77c\u00b7\uace8\ud504\uacf5 \ub864\ubc31\uae4c\uc9c0 | \ube45\uc2a4\uace8\ud504 \uc11c\ucd08\uc810",
-                "thumbnails": "https://i.ytimg.com/vi/O_GY-Hx3CAc/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/TZr-9AHnHmF1d0JB4UfboKmRehqp7TOm2g9BbxGRpxJulqmcj73jPFEHIcdBGdjmmK8rX0dXVQ=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "O_GY-Hx3CAc",
-                "publish": "2026-12-28T01:43:45Z"
+                "channelId": "UC97BAteKQ7YxzviTsMu2fhQ",
+                "channelTitle": "\uc77c\ud30c\ub9cc\ud30c",
+                "title": "\ub3d9\ub124 \ud55c \ubc14\ud034 #\uace8\ud504 #golf",
+                "thumbnails": "https://i.ytimg.com/vi/HgH44gl88_U/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/qD_UGOf7Ww24WnEkQwZHGUuqx32FKYUCZuhLVHQlUKyZIreQUGz98prjavWEQEIRaoe5YYHq=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "HgH44gl88_U",
+                "publish": "2026-12-29T03:30:29Z"
             },
             {
-                "channelId": "UCjUced3dyVgt-m7HsNp110A",
-                "channelTitle": "\ud0ac\ub7ec\uace8\ud504",
-                "title": "\uc2f1\uae00\uace0\uc2183\uba85\uc774\uc11c \uc624\uc7a5 \uce58\uba74 \ubc8c\uc5b4\uc9c0\ub294\uc77c \ud55c\uadf8\ub8e8, \ub3c4\uc9c0\ucc54\ud53c\uc5b8 \uc544\ub984\ub2e4\uc6b4cc \ud790\ucf54\uc2a4",
-                "thumbnails": "https://i.ytimg.com/vi/05V8FW3YAQA/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/vUr69kOYJGXWfQAL54ekCUz-oApb_zyJUvHW8-4l1HIxVphTUCTZZE7YuXNFHG8Edit29LJfWw=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "05V8FW3YAQA",
-                "publish": "2026-12-28T01:30:00Z"
+                "channelId": "UCsJM7o9s64sC2ytU41JyBcw",
+                "channelTitle": "\uace8\ud504\uc120\ub3c4\ubd80\uc7a5",
+                "title": "\ube44\uac70\ub9ac \ub298\uc5b4\ub09c\ub2e4\uace0\uc694? \ub2e4 \ubee5\uc785\ub2c8\ub2e4 | \ud53c\ud305\uc0f5 \uc0ac\uc7a5\uc774 \ud558\ub294 \ub9d0",
+                "thumbnails": "https://i.ytimg.com/vi/CDHQsyL8YPw/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/z2lN-67cir2O86HOJKRSEZOdTHRVAjq7UM-k02mAYVCa512mL89gOoLjS9qmYVDidiby85kcQw=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "CDHQsyL8YPw",
+                "publish": "2026-12-29T03:00:37Z"
             },
             {
-                "channelId": "UCpeIXro7QHgHJJ-WMj1g0Yw",
-                "channelTitle": "BREAK 100 GOLF TV",
-                "title": "\ud788\ud305\uad6c\uac04\uc774\ud574\ud558\uae30\ud83d\udd25#\ud2b8\ub77c\uc6c0 #\uace8\ud504 #golf",
-                "thumbnails": "https://i.ytimg.com/vi/CisfsKl3wQU/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/2p4nI_q03nc3BMWa3Ky8c4k-V7GP9LBobMq0MuUjNfyfVVo9qOw-NIEDfb9gQ2zhnKxvjX4pUA=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "CisfsKl3wQU",
-                "publish": "2026-12-28T01:28:17Z"
+                "channelId": "UCNFrFT2Elbx6UiDPYyfR9Jw",
+                "channelTitle": "\uadf8\ub9b0\uc2a4\ucf00\uce58(GreenSketch)",
+                "title": "\uc67c\ubc1c\ube7c\uae30 \ud574\ub3c4 \ubc29\ud5a5\uc774 \ud2c0\uc5b4\uc9c4\ub2e4\uba74? #\uace8\ud504 #\uace8\ud504\ub808\uc2a8 #\uc544\uc774\uc5b8",
+                "thumbnails": "https://i.ytimg.com/vi/z7iev99C0fg/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/e9jK0o3IExRIq4q-TqMw36N-hmirsiTHo1-KjDRPfYpjsrdoXgEHtGM1EPDYCI9gUpl4QIenUA=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "z7iev99C0fg",
+                "publish": "2026-12-29T03:00:36Z"
             },
             {
-                "channelId": "UCUfEAD-ugf1Gizk37yTyIug",
-                "channelTitle": "\uc1fc\uce20\ud544\ub4dc",
-                "title": "\uace8\ud504\uc7a5\uc758 \ub9e4\uc6b4\ub9db? #\uace8\ud504",
-                "thumbnails": "https://i.ytimg.com/vi/HIJrf_Xazr4/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/iSp6hPSiRSt-CJi7QNInUXXe_b6FZBvWsPCYCe3CDklqRaCLt3t1Je0fgHbHJ4F2yYMPQ4jmRg=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "HIJrf_Xazr4",
-                "publish": "2026-12-28T01:05:26Z"
+                "channelId": "UCnzxc1gnQoMF3MxnPCyjhLQ",
+                "channelTitle": "\ucde8\ubbf8\uc758 \ubaa8\ub4e0\uac83",
+                "title": "\uc544\uc774\uc5b8 \uba40\ub9ac \uce58\ub824\uba74 \ubc31\uc2a4\uc719\ubd80\ud130 \ube7c #\uace8\ud504 #\uc544\uc774\uc5b8 #\uace8\ud504\uafc0\ud301",
+                "thumbnails": "https://i.ytimg.com/vi/kpgec8-KNP8/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/6vonEqWm99ZzY8eguLOvNIh1hFeEDdt5Tp1yu9Nggh30fPfaqsl47Lrsl67nL8JyxU7cC4Aiuw=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "kpgec8-KNP8",
+                "publish": "2026-12-29T03:00:25Z"
             },
             {
-                "channelId": "UCcOPbD4Wy1nNllBobAMgNJA",
-                "channelTitle": "\uc545\ub3d9\uace8\ud504",
-                "title": "\uc9c4\uc0c1 \uc190\ub2d8\uc5d0\uac8c \ub2f9\ud55c \uce90\ub514, \ud1f4\uadfc\ud558\uace0 \uc57c\ucc28 \uc2e0\uccad! #\uace8\ud504 #\uce90\ub514",
-                "thumbnails": "https://i.ytimg.com/vi/uHJavrYQDGk/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/kAIhZ0U3RevdBQnplJKBonqU6std-sM_OnXH4HiA9O_9wXnpBNNh6aE96oe1ms8jev55dsfT=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "uHJavrYQDGk",
-                "publish": "2026-12-28T01:00:39Z"
+                "channelId": "UCfkHMkxmluCfreij7uv1ycA",
+                "channelTitle": "\ubc09\uc9c0\uc54a\uc740 \uace8\ud504\ub9cc\ub7a9 \uace0\uc21c\uc774",
+                "title": "\ub3d9\uc0dd\ud55c\ud14c \uaf41\uc9dc\ub85c \ubc1b\ub294 \uc7a5\ud0c0\ub808\uc2a8! #\ucd5c\ud615\ubbfc\ud504\ub85c #\ucd5c\uc815\ubbfc\ud504\ub85c #\uace8\ud504 #golf #\u30b4\u30eb\u30d5",
+                "thumbnails": "https://i.ytimg.com/vi/QruKIgnhCBs/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/crmmFHBmyQ-Nbil3aP6fchYbGXitEdeMEzSsHM63VtpO3oEz0TrmfIfSKDkSlM5OFqNxiBBb3D0=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "QruKIgnhCBs",
+                "publish": "2026-12-29T03:00:11Z"
+            },
+            {
+                "channelId": "UC_wmozZ-vqn15BOmdNL9eFg",
+                "channelTitle": "\uacf5\uce58\ub294\uba85\ud6c8\uc774",
+                "title": "\ubc15\ubbfc\uc9c0 \ud504\ub85c\ub3c4 \uae30\ub300\ud55c 230m \ub178\ud2f0 \uc0f7, \uacb0\uacfc\ub294?",
+                "thumbnails": "https://i.ytimg.com/vi/XCufc8mJNrM/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/1_E-fQZbIn5basBCNQFpDWC9XYI2E0Qb6oRSCesMPDCyPk60-DQPi-mbtSCRukIbUv_Mu5c-dg=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "XCufc8mJNrM",
+                "publish": "2026-12-29T03:00:03Z"
+            },
+            {
+                "channelId": "UCJsdTA5zKkbmfcoSroohElQ",
+                "channelTitle": "\ud30c\uc6cc\uc2a4\uc719",
+                "title": "\uc784\ud329\ud2b8 \uad6c\uac04 \uc624\ub978\uc190\ubaa9 \uc0ac\uc6a9\uc744 \uae68\ub2ec\uc558\uc2b5\ub2c8\ub2e4  \ub4dc\ub77c\uc774\ubc84\ub294 \uc784\ud329\ud2b8 \uad6c\uac04\uc5d0\uc11c \uc190\ubaa9 \uc2a4\ub0c5\uc73c\ub85c \ud3b4\uc8fc\uace0, \uc544\uc774\uc5b8\uc740 \uc190\ubaa9 \uaebe\uc784\uc744 \uc720\uc9c0\ud588\ub354\ub2c8",
+                "thumbnails": "https://i.ytimg.com/vi/ng2Mph80akM/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/X_EQ5R9vkxDKJsyV1RHAEpg2y_ESlTD5eAcU4kiC7YooZjzA2a-0vZhmlKJARFaHcUJf1tcO=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "ng2Mph80akM",
+                "publish": "2026-12-29T02:40:22Z"
+            },
+            {
+                "channelId": "UCZ7wKeemtoT-7A461JRM6nw",
+                "channelTitle": "\uc6d0\uc0f7\uc628\ub9ac",
+                "title": "\ubd80\uc870\uc7a5 \ubbf8\ud305 #\uace8\ud504 #\ub4dc\ub77c\uc774\ubc84\uc2a4\uc719 #golf  #\ud574\uc800\ub4dc",
+                "thumbnails": "https://i.ytimg.com/vi/jE-NBfqpXQI/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/j5OxxZCU3EYwURGhiM63RLaFLWPQ9DccTXwXPlc2dLZpwkaEqhqimZoFMQcfGIrriwUQ5q2imA=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "jE-NBfqpXQI",
+                "publish": "2026-12-29T02:30:31Z"
+            },
+            {
+                "channelId": "UCXPOS-rKNXefmjCTARcyLJQ",
+                "channelTitle": "\ub4a4\ub545\ud30c\uc774\ud130",
+                "title": "\uc774\ub7f4 \uac70\uba74 \ud640\uc778\uc6d0\uc744 \ud574\uc8fc\uc9c0!! \uc774\uac8c \ub9d0\uc774 \ub418\ub098\uc694\u314b\u314b \ud83e\udd23 #\uace8\ud504 #\uace8\ub9b0\uc774 #\ud640\uc778\uc6d0 #\ud640\uc778\uc6d0\ub3c4\uc804 #\ud30c3 #\ub77c\uc6b4\ub529 #\uace8\ud504\uc1fc\uce20 #shorts #golf #\ub4a4\ub545\ud30c\uc774\ud130",
+                "thumbnails": "https://i.ytimg.com/vi/Cm8bjFD8S8o/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/9MSg4pNrlqQtOmZdkRo9WNdEVcoxuZb0PxSbtuRXoRnL7xFt3XcuxeGiPjhBh3pM3oF_Onn3Gw=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "Cm8bjFD8S8o",
+                "publish": "2026-12-29T02:30:25Z"
+            },
+            {
+                "channelId": "UCnjV8DH0j8k_78iytU6wpHg",
+                "channelTitle": "\ubd81\ud55c\uc0b0 \ucee4\ubba4\ub2c8\ud2f0A",
+                "title": "80\uc138 \ud68c\uc7a5\ub2d8\ub3c4 \uaf3c\uc9dd \ubabb \ud558\ub294 90\uc138 \uace8\ud504 \uc120\uc0dd\ub2d8\uc758 \uc815\uccb4?!\ud83c\udfcc\ufe0f\u200d\u2642\ufe0f",
+                "thumbnails": "https://i.ytimg.com/vi/W49l09h2tVk/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/MZ2brh2PVHfrVF-cz0zm8MZfcElODqVdqw9VKYF5eSbClPI-nfssh6O5F9rmcSYBR5DhrjAC=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "W49l09h2tVk",
+                "publish": "2026-12-29T02:29:00Z"
+            },
+            {
+                "channelId": "UC7TP_G7jLgmven5IxBxiDmg",
+                "channelTitle": "18\ud640 \ub9ac\ud3ec\ud2b8 | 18hole report",
+                "title": "\uc624\ucf00\uc774 \ud55c\ub9c8\ub514\uac00 \uc774\ub807\uac8c \uc5b4\ub835\ub098?\uc11c\ub85c \ub208\uce58\ub9cc \ubcf4\ub294 \uc911 \u314b\u314b #\uace8\ud504 #\uace8\ud504\uc1fc\uce20 #\uace8\ud504\uc720\uba38 #\uc624\ucf00\uc774 #\ud37c\ud305 #\uace8\ud504\ub77c\uc6b4\ub529 #\uace8\ud504\uce5c\uad6c #\uace8\ud504\uc2ec\ub9ac\uc804 #\uace8\ud504\ub9e4\ub108 #\uace8\ud504\uc77c\uc0c1 #18\ud640\ub9ac\ud3ec\ud2b8",
+                "thumbnails": "https://i.ytimg.com/vi/J6jTYuv4SV8/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/N0kROHSy0aHHkfr7Qt2CWuvPyjhN1UPtr3j41dfqAv1wLsb7v8qOYk4F5H-lBadImx6yvSf2=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "J6jTYuv4SV8",
+                "publish": "2026-12-29T02:06:36Z"
             }
         ]
     },
@@ -190,13 +154,22 @@
         "subTitle": "(20)",
         "videoList": [
             {
-                "channelId": "UCa_9mOMr-o04MGZu4X4Up2Q",
-                "channelTitle": "mzgolf \uace8\ud504\ub808\uc2a8",
-                "title": "\uc8fc\ub9d0 \uace8\ud37c\uc758 \uc2e4\uc218 7\uac00\uc9c0, \ud55c \ud640\uc744 \ub530\ub77c\uac00\uba70 \uace0\uce5c\ub2e4 | \ud2f0\uc0f7\ubd80\ud130 \ud37c\ud2b8\uae4c\uc9c0 (3D \ud574\uc124)",
-                "thumbnails": "https://i.ytimg.com/vi/FElVzxVH25I/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/EiPYPb3O2DVoAipXzLngJWS6WZqOwJLt2PBKkAadiKV6hExRsreeo5uFK4WxGXfgdcKMUPEE=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "FElVzxVH25I",
-                "publish": "2026-12-22T08:45:24Z"
+                "channelId": "UCJiYoLar7YdqQ-lWVc3MBkQ",
+                "channelTitle": "\uace8\ud504\ud55c\uc785",
+                "title": "\uace8\ud504\uc7a5 \uadf8\ub9b0\uc774 \ud1b5\uc9f8\ub85c \ub3c8\ub2e4 #shorts #TGL #\uace8\ud504",
+                "thumbnails": "https://i.ytimg.com/vi/9w06ZTCSZz8/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/9bXrEjtNKmzeyXVZC9QeqQOBmDsLwYwKZCTVEiVRjsSbspkmFXqdbh6K6orv9UonQTyckRH2w4w=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "9w06ZTCSZz8",
+                "publish": "2026-12-28T12:10:05Z"
+            },
+            {
+                "channelId": "UCjUced3dyVgt-m7HsNp110A",
+                "channelTitle": "\ud0ac\ub7ec\uace8\ud504",
+                "title": "\ubab0\ub798\uce74\uba54\ub77c \ud604\uc9c1 \uce90\ub514\ub2d8\uacfc 1:1 \ub300\uacb0 \ub5bc\ub5bc\uace8\ud504\uc640 \ube14\ub8e8\uc6d0\uc0c1\uc8fc\uc5d0",
+                "thumbnails": "https://i.ytimg.com/vi/l3fBYH3Vyvc/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/vUr69kOYJGXWfQAL54ekCUz-oApb_zyJUvHW8-4l1HIxVphTUCTZZE7YuXNFHG8Edit29LJfWw=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "l3fBYH3Vyvc",
+                "publish": "2026-12-22T01:30:17Z"
             },
             {
                 "channelId": "UCfmhjLbampyEuJ43Mp_-q8Q",
@@ -208,6 +181,15 @@
                 "publish": "2026-12-14T12:07:20Z"
             },
             {
+                "channelId": "UCIeAlVscIvzTlGpsCmEYt8Q",
+                "channelTitle": "Amazing Korean Golf",
+                "title": "\uc774 \ud37c\ud2b8, \uace0\uac1c\ub294 \uc5b8\uc81c \ub4e4\uae4c?",
+                "thumbnails": "https://i.ytimg.com/vi/aIGm_nCK0Es/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/zyLg5OO4BtR7vv5iXri-T4OOWrCdYoXrj38fbW4qbt3bUo7lNu7gIf3Dk5BxHkOvl6JXDw2j0A=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "aIGm_nCK0Es",
+                "publish": "2026-12-28T22:00:25Z"
+            },
+            {
                 "channelId": "UCZ7wKeemtoT-7A461JRM6nw",
                 "channelTitle": "\uc6d0\uc0f7\uc628\ub9ac",
                 "title": "\ub9dd\uc0bf\uc758 \ubc18\uc804 #\uace8\ud504 #\ud574\uc800\ub4dc #\uc6b0\ub4dc\uc2a4\uc719 #golf",
@@ -217,13 +199,13 @@
                 "publish": "2026-12-27T12:26:05Z"
             },
             {
-                "channelId": "UCwBbxyAiAow6pYhppTXj4Zw",
-                "channelTitle": "\ucfe0\ub2c8\uace8\ud504",
-                "title": "[2026KLPGA] \uc7a5\uc218\uc5f0 \ub4dc\ub77c\uc774\ubc84\uc2a4\uc719 #golf #golfswing #\uace8\ud504 #\uace8\ud504\uc2a4\uc719 #\uc5ec\uc790\uace8\ud504 #\uc5ec\uc790\uace8\ud504\uc2a4\uc719 #\uc218\uc6d0cc",
-                "thumbnails": "https://i.ytimg.com/vi/mkxNllKulBs/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/GkwERtEu_n0BDu_xouJZJXVPSqeOpGD7YMaiRPQaQmxiKqfTE2Pg4rqI0GtvbhDbGlO77PFQ=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "mkxNllKulBs",
-                "publish": "2026-12-27T23:25:24Z"
+                "channelId": "UCwJ0fr6QpFGPGR6WpUV4r8A",
+                "channelTitle": "\ubc31\ub3cc\uc774 \ud0c8\ucd9c\uae30",
+                "title": "\ube44\uac70\ub9ac\ub294 \ud314\uc774 \uc544\ub2c8\ub77c \ub545\uc5d0\uc11c \ub098\uc635\ub2c8\ub2e4 #golf #\uace8\ud504 #\uace8\ud504\ub808\uc2a8",
+                "thumbnails": "https://i.ytimg.com/vi/6VMWDLQH5a0/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/UmDHPQIPrrTlYeeV-5wYWbf4E1eHhcCabHO6FMdz7LQGLesTZNkZuatsdkxiXeNT-Aj9Vzqi0w=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "6VMWDLQH5a0",
+                "publish": "2026-12-22T23:00:24Z"
             },
             {
                 "channelId": "UCMF1PdKvltqrfNwkd4Db-5w",
@@ -244,15 +226,6 @@
                 "publish": "2026-12-10T03:30:01Z"
             },
             {
-                "channelId": "UCpO-qy7g5TgcbDVh45KYjng",
-                "channelTitle": "PowerSwing",
-                "title": "\uc644\uc804 \ub611\ubc14\ub85c 3\ub2e8 \uc0c1\uc2b9 #driver #\uace8\ud504",
-                "thumbnails": "https://i.ytimg.com/vi/gcV1ADlzxJU/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/xbNZkzgTVudq0fM1doDCi2l1Wkh4cfkopYPpvLHF3NUvRY0I0jXvTgFt_rJmLFrUeVWxpmMrMA=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "gcV1ADlzxJU",
-                "publish": "2026-12-28T02:30:31Z"
-            },
-            {
                 "channelId": "UC-0tksfCwflUL3xrf0pQZbw",
                 "channelTitle": "\uc815\ub9d0\ub108\ubb34\uc7ac\ubc0c\uc790\ub098",
                 "title": "\uae40\uc5f0\uacbd\ubcf4\ub2e4 \uace8\ud504 \uc798 \uce5c\ub2e4\ub358 \uc624\uc0c1\uc6b1, \uc2a4\uc719\uc744 \ubcf8 \ubc15\uc138\ub9ac\uc758 \ud55c\ub9c8\ub514 #shorts",
@@ -260,24 +233,6 @@
                 "profileUrl": "https://yt3.ggpht.com/ytc/AIdro_lqZZRWVeH6XqGcG2ZzeqBwu4JEmbDI7YNnRMhtqBHk1FvxA0I=s88-c-k-c0x00ffffff-no-rj",
                 "videoId": "5LcD0k5Tm8M",
                 "publish": "2026-12-24T12:00:20Z"
-            },
-            {
-                "channelId": "UCR0CcFKPsu1sJxFfzeRn4gw",
-                "channelTitle": "\uace8\ud504\uc5f0\uad6c\uc18c",
-                "title": "\ubc31\ub3cc\uc774 99%\uac00 \ubaa8\ub974\ub294 \uc77c\uad00\ub41c \ud37c\ud305\ud558\ub294 \ubc95.",
-                "thumbnails": "https://i.ytimg.com/vi/fxldTFMz8RI/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/PSt8cdCrWv9DtkQnqRG-8z--6VzY6EvDCsYVbL8cMymvTviE93sGh98NgPVcoL2yFv_F8Ati41Q=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "fxldTFMz8RI",
-                "publish": "2026-12-25T04:39:33Z"
-            },
-            {
-                "channelId": "UC_922vhj4aQCVYrWEiXA2GA",
-                "channelTitle": "193Golf",
-                "title": "\uace8\ud504 \uac70\ub9ac \uc870\uc808, \uc190\ubaa9\uacfc \ud5e4\ub4dc \uc704\uce58\uac00 \ud575\uc2ec\uc785\ub2c8\ub2e4!",
-                "thumbnails": "https://i.ytimg.com/vi/perEMJkABTs/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/OxYXR9Xq136-saBQlH37lPKlw_33Q-ed_IuqFbzCjBxnlrLrC2_ULCBHTa-EhRIxISr-H8JzWnI=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "perEMJkABTs",
-                "publish": "2026-12-21T01:59:01Z"
             },
             {
                 "channelId": "UC_rnSXkRcsg3s58mkiD9P9g",
@@ -298,24 +253,6 @@
                 "publish": "2026-12-19T12:10:43Z"
             },
             {
-                "channelId": "UCev5yPzp9SLn0r6r93iQwJw",
-                "channelTitle": "\ub9ac\ubdf0\ud55c\uc218",
-                "title": "\uace8\ud504 \uc548 \uce58\ub294 99%\uac00 \ubaa8\ub974\ub294 \uae30\uacc4",
-                "thumbnails": "https://i.ytimg.com/vi/fbAB-MAL6xY/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/aRWWbh2RHNM0dR8FVcUsHPRLA2JRGuJKZ5BY1OxX8sRBG3JAr8rt7wfkf2ReJwudpEJ3EOBk6A=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "fbAB-MAL6xY",
-                "publish": "2026-12-27T20:45:15Z"
-            },
-            {
-                "channelId": "UCAjugljL_eOkIQZVV-ll7Ew",
-                "channelTitle": "\uc591\ud30c\ucee4\ud50cyangpagolfcouple",
-                "title": "\uc774\ub807\uac8c \ud37c\ud305\uc5f0\uc2b5\ud558\uba74 3\ud37c\ud130 \uc548\ud55c\ub2e4\uace0? #\uace8\ud504 #\ud37c\ud305 #\ud37c\ud305\uc5f0\uc2b5 #\uace8\ud504\ub808\uc2a8",
-                "thumbnails": "https://i.ytimg.com/vi/syq2XsaDLTg/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/LYXSLspB_zOKC9XDxEbZyHS8Il3a9nMzr4d7-ygGUlq8wB7FghlzOClnWGk5yYZnwyPiNaV3=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "syq2XsaDLTg",
-                "publish": "2026-12-27T13:27:18Z"
-            },
-            {
                 "channelId": "UCAiXJlBVFg0AehnYhHlOIAQ",
                 "channelTitle": "\uace8\ud504\uc778\ub825\uc18c \uc774\uc18c\uc7a5",
                 "title": "\ud558\ub298\uc5d0\uc11c \uacf5 \ub5a8\uc5b4\uc9d0 \ud558... #\uace8\ud504",
@@ -323,6 +260,24 @@
                 "profileUrl": "https://yt3.ggpht.com/GevZy5RbJEyKTl7dYQxZ_MvW-Mz-30P9Ab1cS7VqYNwqeNIxEXe7ERKiSNWKQBDLOhCST0opCA=s88-c-k-c0x00ffffff-no-rj",
                 "videoId": "Qd0cWpDalDY",
                 "publish": "2026-11-04T01:09:48Z"
+            },
+            {
+                "channelId": "UC_j5NsMkppC1lKr0BocpFxA",
+                "channelTitle": "\ubc15\uc8fc\uc601\uc758 \ud2f0\ubc15\uc2a4[teebox]",
+                "title": "\uad6d\uac00\ub300\ud45c \uc0c1\ube44\uad70\uc774 \uc54c\ub824\uc8fc\ub294 \ub4dc\ub77c\uc774\ubc84 \uc798\uce58\ub294\ubc95 #\uace8\ud504\ub808\uc2a8 # #\uace8\ud504 #\ubc15\uc8fc\uc601\ud504\ub85c",
+                "thumbnails": "https://i.ytimg.com/vi/vCND2Zz9zQw/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/KwOovzplSxalKOWL8m7kjmRWkp89VvR9mOHJygLFG-GKugPB_nzfTvmU5PkUy2G5GPY1hyPvHw=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "vCND2Zz9zQw",
+                "publish": "2026-12-25T09:56:36Z"
+            },
+            {
+                "channelId": "UCoBmbcD8x-8MWchbhg7o0Eg",
+                "channelTitle": "\ubcc4\ubcc4\uc5f0\uad6c\uc18c",
+                "title": "\uace8\ud504\uacf5\uc740 \uc65c \uc6c0\ud479\uc6c0\ud479 \ud30c\uc5ec \uc788\uc744\uae4c? \ub9e4\ub048\ud558\uba74 \uc808\ubc18\ubc16\uc5d0 \ubabb \uac11\ub2c8\ub2e4 #shorts",
+                "thumbnails": "https://i.ytimg.com/vi/TkqpIW_eQeY/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/u9EhvVZV805rwaPI6gmGeyjCaBLce1eJQnnHCotIeAbeWF6Iink0Row_ppdigo3HL80ZK7NP=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "TkqpIW_eQeY",
+                "publish": "2026-12-29T01:32:41Z"
             },
             {
                 "channelId": "UC4QnfylmibZHS1rJcwbhLBA",
@@ -352,15 +307,6 @@
                 "publish": "2026-12-27T23:00:38Z"
             },
             {
-                "channelId": "UCVtIcMmbOQEqNSAGz0Dt3jQ",
-                "channelTitle": "\ud544\ub4dc \ub178\ud2b8",
-                "title": "\u1103\u1173\u1105\u1161\u110b\u1175\u1107\u1165 \uc2ac\ub77c\uc774\uc2a4 \uc6d0\uc778 \ucd1d\uc815\ub9ac #\uace8\ud504 #\uc2ac\ub77c\uc774\uc2a4",
-                "thumbnails": "https://i.ytimg.com/vi/ddgBWNwgK30/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/DT-o3ub8lyyNroZR4dLu2Cmsaj8etp3kk56dYVoY_iinCUZvtpSk6la5LesreyUKgxUQU2c6gg=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "ddgBWNwgK30",
-                "publish": "2026-12-27T12:24:09Z"
-            },
-            {
                 "channelId": "UCKIBF2WnWLJbpZJbZiBw6hA",
                 "channelTitle": "\ud56b\uc774\uc288\ud3ec\ucc29",
                 "title": "\uc5f0\uc608\uc778\uc774\uace0 \uc0dd\uacc4\uace0 \ub2e4 \ub54c\ub824\uce5c\ub4a4 \uace8\ud504\uc5d0 \ubbf8\uce5c \uace8\ud504\uad11 \uc2a4\ud0c0 TOP10",
@@ -368,6 +314,24 @@
                 "profileUrl": "https://yt3.ggpht.com/lLkKMwQQqg4cqV2jUI9QSwR7_FJzCLUS7XLkrS_W0d-x72djFAeF0rLUw6KFLnf0rQZeq_VhSQ=s88-c-k-c0x00ffffff-no-rj",
                 "videoId": "ufqqZ29eBHk",
                 "publish": "2026-10-10T09:00:14Z"
+            },
+            {
+                "channelId": "UCU7bxG0IjsGW0ay3yqsK9kw",
+                "channelTitle": "\ud6c8\uace8\ud504",
+                "title": "\uc544\uc774\uc5b8 \uce60 \ub54c \uc815\uba74\uc5d0\uc11c \uc774 3\uac00\uc9c0\ub9cc \ubcf4\uc138\uc694 #\uace8\ud504\ub808\uc2a8 #\uc544\uc774\uc5b8 #\uace8\ud504\uc2a4\uc719",
+                "thumbnails": "https://i.ytimg.com/vi/FRO8anV8rkQ/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/QTYRUyDIlspao8uEHw4CRk8qaOSMsKeyhXuNaAZT81rAWRUxek0puuod0STwhXO2smSpnppSHkc=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "FRO8anV8rkQ",
+                "publish": "2026-12-24T03:00:36Z"
+            },
+            {
+                "channelId": "UCJiYoLar7YdqQ-lWVc3MBkQ",
+                "channelTitle": "\uace8\ud504\ud55c\uc785",
+                "title": "\ub0a8\uc740 \uc2dc\uac04 5\ucd08, \uc55e\uc11c \ube57\ub098\uac04 \uadf8 \uc0f7\uc744 \ub610 \uaebc\ub0c8\ub2e4 #\uace8\ud504 #golfswing #\uae40\uc2dc\uc6b0",
+                "thumbnails": "https://i.ytimg.com/vi/PGSGpV12CaQ/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/9bXrEjtNKmzeyXVZC9QeqQOBmDsLwYwKZCTVEiVRjsSbspkmFXqdbh6K6orv9UonQTyckRH2w4w=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "PGSGpV12CaQ",
+                "publish": "2026-12-21T10:30:09Z"
             }
         ]
     },
@@ -376,184 +340,184 @@
         "subTitle": "(20)",
         "videoList": [
             {
-                "channelId": "UCCt2Qf8Qwd5ouCiUTuebpoA",
-                "channelTitle": "\ud558\ud504\uc2a4\uc719",
-                "title": "\uc544\uc774\uc5b8 \uc2a4\uc719 \ud68c\uc804 \uc5f0\uc2b5! \ub2e4\uc6b4\uc2a4\uc719\uc5d0\uc11c \uadf8\ub9bd \ub05d\uc774 \uacf5\uc744 \ud5a5\ud558\ub3c4\ub85d \ud68c\uc804\ud574 \ubcf4\uc138\uc694. \uc62c\ubc14\ub978 \uc2a4\uc719 \uada4\ub3c4\uc640 \ubab8\ud1b5 \ud68c\uc804 \uac10\uac01\uc744 \uc775\ud788\ub294 \ub370 \ub3c4\uc6c0\uc774 \ub429\ub2c8\ub2e4. #\uace8\ud504\ub808\uc2a8 #\uc544\uc774\uc5b8\uc2a4\uc719 #\ub2e4\uc6b4\uc2a4\uc719",
-                "thumbnails": "https://i.ytimg.com/vi/CqC9S5XjMDU/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/FC-k6d7juRazyP-W4wb1XDaz8Bzmg1hiyD6dmrFJnsJAId7swfrz_isrxFZwVUnB1-Dh2gmDscg=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "CqC9S5XjMDU",
-                "publish": "2026-12-28T03:00:23Z"
+                "channelId": "UC6jvdMSLbpjJcQfRnv4TEoQ",
+                "channelTitle": "GOLF 365",
+                "title": "\ucc44 \uac70\uafb8\ub85c \uc7a1\uace0 \ub530\ub77c\ud574\ubcf4\uc774\uc18c",
+                "thumbnails": "https://i.ytimg.com/vi/BVKC_c05SJc/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/vHvU9uv91Goz6vVSQBqBXbSTCrXMGw1j-H06ZG1-B3o9VLks8H9Z-3fllscDNxcPva87D4xGVYc=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "BVKC_c05SJc",
+                "publish": "2026-12-29T04:15:31Z"
             },
             {
-                "channelId": "UCu5ATM-K3DvXSMy9b99WKSA",
-                "channelTitle": "\uac15\uc720\uc815\ud504\ub85c[\uace8\ud504\ubbf8\ub2db]",
-                "title": "\ub2e4\uc6b4\uc2a4\uc719, \uc6b4\uc804\ud55c\ub2e4\uace0 \uc0dd\uac01\ud558\uba74 \uc815\ub9d0 \uc27d\uc2b5\ub2c8\ub2e4!",
-                "thumbnails": "https://i.ytimg.com/vi/VI7xh6EmFEw/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/xBj8ogv1GQYa4SDBvGLMLVlfC-kOJbfB7PSXibrausforM-QcjcKLXW4zg2yj75zmG-7jcko0cc=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "VI7xh6EmFEw",
-                "publish": "2026-12-28T03:00:33Z"
+                "channelId": "UCLaM5HMjXstJR9UlRRYVM1w",
+                "channelTitle": "golfbox",
+                "title": "5\ub144 \uc5f0\uc18d \uc62c\ud574\uc758 \uc120\uc218\uc2a4\uc719\ubcf4\uace0 \ub290\ub080\uc810\uc740",
+                "thumbnails": "https://i.ytimg.com/vi/G1IvA7iclWY/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/k5mZDyAoV_kcCZ9s-DJkLMNTZ-lgdapcJhamKac18HJqf_RklVyQXW_G65zn_plbHWFXyLfdRw=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "G1IvA7iclWY",
+                "publish": "2026-12-29T04:08:19Z"
+            },
+            {
+                "channelId": "UCDq6UOoqNLVmjG-I9tc8ygg",
+                "channelTitle": "\uc2a4\ucf00\uce58\uace8\ud504",
+                "title": "\uac00\uc0b0 \uc2a4\ucf00\uce58 \uace8\ud504 \uc784\uc218\uc9c4 \ud504\ub85c #golfswing #\uace8\ud504\uc2a4\uc719 #\uace8\ud504\ub808\uc2a8",
+                "thumbnails": "https://i.ytimg.com/vi/jpknNleKP0U/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/RNct2Sj6eVgOfOhZOhGa0Ipba61xoWtmiHFqS73BSiFngVFElnAxvfeVnrEHP9fu82qtr6bWjfA=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "jpknNleKP0U",
+                "publish": "2026-12-29T04:04:29Z"
+            },
+            {
+                "channelId": "UCFnlW6kurW_XxJIJpksCPQg",
+                "channelTitle": "\uc774\uacbd\uc11d",
+                "title": "\uac19\uc740 \ud798\uc778\ub370 \uc65c \ube44\uac70\ub9ac\uac00 \ub2e4\ub97c\uae4c? 5\ubd84\uc73c\ub85c \ub05d\ub0b4\ub294 \uace8\ud504 \uc2a4\uc719 \uba54\ucee4\ub2c8\uc998",
+                "thumbnails": "https://i.ytimg.com/vi/4w0i9HmVd84/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/ytc/AIdro_lVLsIG8ZUfAkD1Dp7fXJmCAYdTKRDu0zdiaOLNxYU=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "4w0i9HmVd84",
+                "publish": "2026-12-29T04:02:57Z"
+            },
+            {
+                "channelId": "UCDq6UOoqNLVmjG-I9tc8ygg",
+                "channelTitle": "\uc2a4\ucf00\uce58\uace8\ud504",
+                "title": "\uac00\uc0b0 \uc2a4\ucf00\uce58 \uace8\ud504 \ubc15\ud604\uc9c4 \ud504\ub85c \ub4dc\ub77c\uc774\ubc84 \ube44\uac70\ub9ac \uafc0\ud301 #\uace8\ud504\uc2a4\uc719 #\uace8\ud504\ub808\uc2a8 golfswing",
+                "thumbnails": "https://i.ytimg.com/vi/QF5yEqdFXoM/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/RNct2Sj6eVgOfOhZOhGa0Ipba61xoWtmiHFqS73BSiFngVFElnAxvfeVnrEHP9fu82qtr6bWjfA=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "QF5yEqdFXoM",
+                "publish": "2026-12-29T04:01:10Z"
+            },
+            {
+                "channelId": "UCfgKj8P6znF9dh05Oy-7I-A",
+                "channelTitle": "\uc628\ub2ec\uc774\ub124",
+                "title": "\uace8\ud504\uc7a5\uc5d0\uc11c \ucee4\ub2e4\ub780 \ub9c9\ub300\uc0ac\ud0d5\uc744 \ud718\ub458\ub7ec\uc694 #shorts",
+                "thumbnails": "https://i.ytimg.com/vi/csEbynfeiSQ/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/jDjojWQDlx40LB2xSR7pmIzWaVo87AYP-omet68vQprhRnxzX7MMudvhfDCgDMqRXrcjyaVS=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "csEbynfeiSQ",
+                "publish": "2026-12-29T04:00:16Z"
+            },
+            {
+                "channelId": "UCSd7kzI-GFsHXaxFKxPrjUw",
+                "channelTitle": "\uace8\ud504 \ud574\ubd80\uc2e4",
+                "title": "\ud5c8\ub9ac \ub3cc\ub9ac\uc9c0 \ub9c8\uc138\uc694! \ud504\ub85c\uac00 \uc9c4\uc9dc \ub3cc\ub9ac\ub294 \ub450 \uacf3",
+                "thumbnails": "https://i.ytimg.com/vi/hLYU34RM-Wk/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/QN7TXv6zN5efkIPEGA94YF--VOprecegDbg1BiK_0reA-qRU2c9BzzDE9zj_z1eTs3FZlxsm=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "hLYU34RM-Wk",
+                "publish": "2026-12-29T04:00:24Z"
+            },
+            {
+                "channelId": "UC50X8q20IV159Ly6dO4VViw",
+                "channelTitle": "\uc694\uc998\uace8\ud504",
+                "title": "\ub4a4\ub545 \uc5c6\uc560\ub294 \ubc95, \ucc9c\ucc9c\ud788 \ud55c \ubc88 \ub530\ub77c \ud558\uace0 \uccd0\ub77c",
+                "thumbnails": "https://i.ytimg.com/vi/bdz61pMhAVI/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/uGO748gO8pDZdrXoIgjhpZQymQmnlmwL8MjGxu09bgJvvpbMBH1MsdojrYV3Ls-ToMIRjMiZKQ=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "bdz61pMhAVI",
+                "publish": "2026-12-29T03:45:30Z"
+            },
+            {
+                "channelId": "UCWTQOFiFrI6J5zBaL0mnOvA",
+                "channelTitle": "\ub2e4\uc6b4\uc2a4\uc719",
+                "title": "\ub2e4\uc6b4\uc2a4\uc719 \ub550 \uc67c\ubc1c\ub85c \ub545\uc744 \ucb49 \ubc00\uc5b4\ub0b4\uc138\uc694",
+                "thumbnails": "https://i.ytimg.com/vi/iKipc6YlUxM/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/JvJ0uhVj4FbHyI9YilIcyhlDzgwglRbokV-uRXL3MYaylLe9pSvB3_byABnxlSVNpryWQOao=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "iKipc6YlUxM",
+                "publish": "2026-12-29T03:30:10Z"
+            },
+            {
+                "channelId": "UC2t3cVB9-z4derfPrUBCtbA",
+                "channelTitle": "\uc2a4\uc719\ubba4\uc988 SwingMuse Golf",
+                "title": "\ub12c\ub9ac \ucf54\ub2e4 \ubc31\uc2a4\uc719, \ud131 \ubc11\uc744 \ubcf4\uc138\uc694 #\uace8\ud504\uc2a4\uc719 #\uc2a4\uc719\ubba4\uc988",
+                "thumbnails": "https://i.ytimg.com/vi/KSCdX48vmSs/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/Qd8ldGPTSpU41zx8m3PiD1jBK10wU3r9HT29W4CSJJwAaVWR4sxesNOi3QuzKYB9GKhojwnjYQ=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "KSCdX48vmSs",
+                "publish": "2026-12-29T03:30:16Z"
             },
             {
                 "channelId": "UC6jvdMSLbpjJcQfRnv4TEoQ",
                 "channelTitle": "GOLF 365",
-                "title": "These upperclassmen swings",
-                "thumbnails": "https://i.ytimg.com/vi/OaOch-3jqHg/mqdefault.jpg",
+                "title": "\uc5ed\uc2dc KLPGA \uc120\uc218\ub4e4\uc758 \uc2a4\uc719\uc740 \ub2e4\ub974\ub124\uc694 \ud83d\ude0d\u26f3",
+                "thumbnails": "https://i.ytimg.com/vi/vZyAk2DmmQk/mqdefault.jpg",
                 "profileUrl": "https://yt3.ggpht.com/vHvU9uv91Goz6vVSQBqBXbSTCrXMGw1j-H06ZG1-B3o9VLks8H9Z-3fllscDNxcPva87D4xGVYc=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "OaOch-3jqHg",
-                "publish": "2026-12-28T03:00:13Z"
+                "videoId": "vZyAk2DmmQk",
+                "publish": "2026-12-29T03:28:39Z"
             },
             {
-                "channelId": "UCNyuaAGbnoMh_fEziVmVGig",
-                "channelTitle": "\ud638\ub3cc\uc774TV",
-                "title": "\uace8\ud504 \uadf8 \ucc38 \ub300\ub2e8\ud55c \uc6b4\ub3d9\uc778\ub4ef \ud558\ub2c8 \uadf8\ub0e5 \uc990\uae41\uc2dc\ub2e4 #\ub0b4\ub9d8\ub300\ub85c #\uace8\ud504\uc2a4\uc719 #\uace8\ud504\uba58\ud0c8",
-                "thumbnails": "https://i.ytimg.com/vi/nAeUxEpp4Iw/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/MEMsHEfwaULaIZmPOkihwXcl6ZL2iFdtIO7yWRx3HAkyNS-kBb4iFuSpr0yaLMif2aKyO-5eMLs=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "nAeUxEpp4Iw",
-                "publish": "2026-12-28T02:57:51Z"
+                "channelId": "UCRq4IHgrhEHwd1IIEnG9JNg",
+                "channelTitle": "Swing Evolution",
+                "title": "\ub85c\ub9ac\u00b7\ud0c0\uc774\uac70\u00b7\uc2a4\ucf54\ud2f0, \ub2e4\uc6b4\uc2a4\uc719 \ub54c \uc67c\uc190\uc740 \uc5b4\ub514\ub85c? | Watch the Lead Hand #golf #\uc7a5\ud0c0\uc758\uc870\uac74 #\uace8\ud504",
+                "thumbnails": "https://i.ytimg.com/vi/G5swJeDjoec/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/nZph-PI0T5uX6GxqW7AU3AZEdDrh1VgZVe2ATTEdP08gXKxl_GKfGlmpngRLtYlVmLHb3dQT=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "G5swJeDjoec",
+                "publish": "2026-12-29T03:16:09Z"
+            },
+            {
+                "channelId": "UCY6IWlVGOF-WebbsTtvOD2Q",
+                "channelTitle": "\uacbd\uae30\ud300\uc7a5\uc758 \uace8\ud504\uc0dd\ud65c",
+                "title": "\uc5b4\ud504\ub85c\uce58 \uac70\ub9ac \ub9de\ucd94\ub294 \uac00\uc7a5 \uc26c\uc6b4 \ubc29\ubc95 #\uace8\ud504\ub808\uc2a8 #\uace8\ud504\uc2a4\uc719 #\uc5b4\ud504\ub85c\uce58\uc0f7 #golf",
+                "thumbnails": "https://i.ytimg.com/vi/E5F3LRjPQZA/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/HmjwCuK6Wagltgujngft4Tu58Xc6MePDMi88ZcL0qlt07Cnrmth8GdgIMm15lYs34_ALTM561iA=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "E5F3LRjPQZA",
+                "publish": "2026-12-29T03:04:03Z"
+            },
+            {
+                "channelId": "UCjXONPQtWMy49QB-QkuxF_Q",
+                "channelTitle": "YJ\ubaa8\ub358\uace8\ud504",
+                "title": "down swing \ud314\ub85c \uc2dc\uc791 \ud558\ub290\ub0d0? \ucd95\uc73c\ub85c \uc2dc\uc791 \ud558\ub290\ub0d0?, cooking \ud558\ub290\ub0d0? hinge \ud558\ub290\ub0d0?, arm swing \uc774\ub0d0? body swing \uc774\ub0d0?",
+                "thumbnails": "https://i.ytimg.com/vi/a9E3yBwHRiQ/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/ytc/AIdro_mpMaBXspp2VmAPbdYmLhfaPMN5E0do-ctz2G6g7HQ=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "a9E3yBwHRiQ",
+                "publish": "2026-12-29T03:00:28Z"
+            },
+            {
+                "channelId": "UCCt2Qf8Qwd5ouCiUTuebpoA",
+                "channelTitle": "\ud558\ud504\uc2a4\uc719",
+                "title": "\ubc31\uc2a4\uc719\uc5d0\uc11c \uc591\ud314 \uc0ac\uc774\uc758 \uac04\uaca9\uc744 \uc720\uc9c0\ud558\uc138\uc694! \ub450 \ud314\uc774 \ud558\ub098\ucc98\ub7fc \ud568\uaed8 \uc6c0\uc9c1\uc5ec\uc57c \uc548\uc815\uc801\uc778 \ubc31\uc2a4\uc719\uacfc \uc77c\uad00\ub41c \uc2a4\uc719 \uada4\ub3c4\ub97c \ub9cc\ub4e4 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+                "thumbnails": "https://i.ytimg.com/vi/p35XErOp2_w/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/FC-k6d7juRazyP-W4wb1XDaz8Bzmg1hiyD6dmrFJnsJAId7swfrz_isrxFZwVUnB1-Dh2gmDscg=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "p35XErOp2_w",
+                "publish": "2026-12-29T03:00:38Z"
+            },
+            {
+                "channelId": "UC_vNjg2Xr2emC_4AaA_R5ug",
+                "channelTitle": "SINGGLO",
+                "title": "\uc62c\ud574 \uac00\uc7a5 \ube5b\ub0ac\ub358 \uc2a4\uc719, \ubc14\ub85c \uc774\uac70\uc8e0 \u2728 | KLPGA \uae40\ubbfc\uc194(Minsol Kim) #\uc751\uc6d0\ub9b4\ub808\uc774 #\uae40\ubbfc\uc1942026",
+                "thumbnails": "https://i.ytimg.com/vi/jewqPWyY1VA/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/CBwdWpfRp8Jyc4IZHYbPBvuZhzCeO2Gok_eTGW9787RP5Y9aQcTIorMwonc9-0Y5Zoe86-VG=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "jewqPWyY1VA",
+                "publish": "2026-12-29T02:51:35Z"
             },
             {
                 "channelId": "UCFySFgDVB9L5_4EUn4T6Msg",
                 "channelTitle": "\ud30c\uc6cc\uc2a4\uc719TV",
-                "title": "\uc544\uc774\uc5b8 \ud799\ud134 \ub9ac\ub4dc \uc2a4\uc719\uc744 \uae68\ub2ec\uc558\uc2b5\ub2c8\ub2e4  \ubc31\uc2a4\uc719 \ud0d1\uc5d0\uc11c \uba3c\uc800 \uc67c\ucabd \uc5c9\ub369\uc774\ub97c \ub4a4\ub85c \ube7c\uc8fc\uace0, \ubab8\ud1b5 \ud68c\uc804\ud588\ub354\ub2c8",
-                "thumbnails": "https://i.ytimg.com/vi/x6Myd9CcYKE/mqdefault.jpg",
+                "title": "\uc27d\uac8c \uce58\ub294 \uc544\uc774\uc5b8 \uc2a4\uc719\uc744 \uae68\ub2ec\uc558\uc2b5\ub2c8\ub2e4  \ubc31\uc2a4\uc719 \ud0d1\uc5d0\uc11c \uc7a0\uc2dc \uba48\ucd94\uace0, \uc790\uc5f0\uc2a4\ub7fd\uac8c \ud314\uc774 \uc218\uc9c1\uc73c\ub85c \ub5a8\uc5b4\uc9c0\uba74\uc11c \ubab8\ud1b5 \ud68c\uc804\ud588\ub354\ub2c8",
+                "thumbnails": "https://i.ytimg.com/vi/SVLgMu_bkzI/mqdefault.jpg",
                 "profileUrl": "https://yt3.ggpht.com/fvrjpZW05U6dkmbztlOaYJu69vxwFQlS2Dpn7yw-nK-LKsDBpFHkSCz-uEgkuB7Vv-NbY9wCYg=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "x6Myd9CcYKE",
-                "publish": "2026-12-28T02:50:14Z"
+                "videoId": "SVLgMu_bkzI",
+                "publish": "2026-12-29T02:50:07Z"
             },
             {
-                "channelId": "UCFySFgDVB9L5_4EUn4T6Msg",
-                "channelTitle": "\ud30c\uc6cc\uc2a4\uc719TV",
-                "title": "\ub871\uc544\uc774\uc5b8 \uc784\ud329\ud2b8 \uc190\ub9db\uc744 \uae68\ub2ec\uc558\uc2b5\ub2c8\ub2e4  \ud074\ub7fd\uc744 \uac77\uc5b4 \uc62c\ub9ac\uc9c0 \uc54a\uace0, \ub0ae\uace0 \uae38\uac8c \uae54\uc544\uc11c \uc784\ud329\ud2b8\ud588\ub354\ub2c8",
-                "thumbnails": "https://i.ytimg.com/vi/zMFaew-fGWw/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/fvrjpZW05U6dkmbztlOaYJu69vxwFQlS2Dpn7yw-nK-LKsDBpFHkSCz-uEgkuB7Vv-NbY9wCYg=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "zMFaew-fGWw",
-                "publish": "2026-12-28T02:50:24Z"
+                "channelId": "UCq4YTdqlH1hFpcL-XhVmTGg",
+                "channelTitle": "SWINGIGOLFTV",
+                "title": "\ub4dc\ub77c\uc774\ubc84 \uc2ac\ub77c\uc774\uc2a4\uac00 \ub098\uc624\ub294 \uc774\uc720\ub97c \uccb4\ud06c\ud574\ubcf4\uc138\uc694\ud83d\udd25 instagram@jinhyeok_golf  #golfswing",
+                "thumbnails": "https://i.ytimg.com/vi/-CMewXRqoXY/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/oblBJffCO9VlwR8A1joJgXG57OmuVpwtspC4xyd5naLLD4hADuhA0DI_kfj_wLJ02OSDKNM-=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "-CMewXRqoXY",
+                "publish": "2026-12-29T02:40:08Z"
             },
             {
                 "channelId": "UCJsdTA5zKkbmfcoSroohElQ",
                 "channelTitle": "\ud30c\uc6cc\uc2a4\uc719",
-                "title": "\ub4dc\ub77c\uc774\ubc84 \ubd80\ub4dc\ub7ec\uc6b4 \uc2a4\uc719 \ube44\uacb0\uc744 \uae68\ub2ec\uc558\uc2b5\ub2c8\ub2e4  \ubc31\uc2a4\uc719 \ud0d1\uc5d0\uc11c \ud074\ub7fd \ud5e4\ub4dc\uac00 \uc5b4\uae68\ub85c \ud22d \ub5a8\uc5b4\uc9c8 \ub54c, \uc190\ubaa9 \uc2a4\ub0c5\uc73c\ub85c \ub358\uc84c\ub354\ub2c8",
-                "thumbnails": "https://i.ytimg.com/vi/9jB0NqXq35M/mqdefault.jpg",
+                "title": "\uc784\ud329\ud2b8 \uad6c\uac04 \uc624\ub978\uc190\ubaa9 \uc0ac\uc6a9\uc744 \uae68\ub2ec\uc558\uc2b5\ub2c8\ub2e4  \ub4dc\ub77c\uc774\ubc84\ub294 \uc784\ud329\ud2b8 \uad6c\uac04\uc5d0\uc11c \uc190\ubaa9 \uc2a4\ub0c5\uc73c\ub85c \ud3b4\uc8fc\uace0, \uc544\uc774\uc5b8\uc740 \uc190\ubaa9 \uaebe\uc784\uc744 \uc720\uc9c0\ud588\ub354\ub2c8",
+                "thumbnails": "https://i.ytimg.com/vi/ng2Mph80akM/mqdefault.jpg",
                 "profileUrl": "https://yt3.ggpht.com/X_EQ5R9vkxDKJsyV1RHAEpg2y_ESlTD5eAcU4kiC7YooZjzA2a-0vZhmlKJARFaHcUJf1tcO=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "9jB0NqXq35M",
-                "publish": "2026-12-28T02:40:29Z"
+                "videoId": "ng2Mph80akM",
+                "publish": "2026-12-29T02:40:22Z"
             },
             {
                 "channelId": "UCo1eZ5QqphReVgcKmbqu4kQ",
                 "channelTitle": "\uc544\uc774\uc5b8_ASMR",
-                "title": "\uacf5\uc774 \ub611\ubc14\ub85c \uac00\ub294 \uc544\uc774\uc5b8 \uc2a4\uc719\uc744 \uae68\ub2ec\uc558\uc2b5\ub2c8\ub2e4  \ud0d1\uc5d0\uc11c \uc624\ub978\uc190\uc744 \ubb38 \uc5f4\ub4ef\uc774 \ub3cc\ub9ac\uba70 \ud314\uc744 \ub0b4\ub9ac\uace0 \ubab8\ud1b5 \ud68c\uc804\ud588\ub354\ub2c8",
-                "thumbnails": "https://i.ytimg.com/vi/9zD4OmtMg0w/mqdefault.jpg",
+                "title": "\ub4dc\ub77c\uc774\ubc84 \ub358\uc9c0\ub294 \ud0c0\uc774\ubc0d\uc744 \uae68\ub2ec\uc558\uc2b5\ub2c8\ub2e4  \ud0d1\uc5d0\uc11c \uc0e4\ud504\ud2b8\ub97c \uc5b4\uae68\uc5d0 \uac78\uce58\ub4ef\uc774 \ub0b4\ub9ac\uace0, \uc774\ub54c \ud074\ub7fd\uc744 \ub358\uc84c\ub354\ub2c8",
+                "thumbnails": "https://i.ytimg.com/vi/UfQG5e4VVIo/mqdefault.jpg",
                 "profileUrl": "https://yt3.ggpht.com/xTi0pND6A83R4Kwvdj7wlu-8V_u8HR1TXLW7Aay77yZC1sm-qfQHT89kwHG1awKrNcNOicLMbjg=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "9zD4OmtMg0w",
-                "publish": "2026-12-28T02:30:38Z"
-            },
-            {
-                "channelId": "UCYPdyfXy1tqI07AuTWe0Lgg",
-                "channelTitle": "\ubc15\uc81c\uc6d0 \uace8\ud504\uc544\uce74\ub370\ubbf8",
-                "title": "100 vs 160 #\uace8\ud504 #\uace8\ud504\uc1fc\uce20 #\uace8\ud504\ub808\uc2a8 #\uace8\ud504\uc5f0\uc2b5 #\uace8\ud504\uc2a4\uc719",
-                "thumbnails": "https://i.ytimg.com/vi/4lqPzEQOndE/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/HuvUv60n_zHLtFVwbBnxoBnkP-fy7bt6aXDW1SAWtHasZEexxsrOthWfH68zPUgCgcsgAOco=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "4lqPzEQOndE",
-                "publish": "2026-12-28T02:00:39Z"
-            },
-            {
-                "channelId": "UC_922vhj4aQCVYrWEiXA2GA",
-                "channelTitle": "193Golf",
-                "title": "\uace8\ud504 \ub611\ub531\uc774\ubd80\ud130 \ud480\uc2a4\uc719\uae4c\uc9c0! \uc2a4\uc719 \uacfc\uc815 \ud55c\ub208\uc5d0 \ubcf4\uae30",
-                "thumbnails": "https://i.ytimg.com/vi/Vm0VBL9vWw4/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/OxYXR9Xq136-saBQlH37lPKlw_33Q-ed_IuqFbzCjBxnlrLrC2_ULCBHTa-EhRIxISr-H8JzWnI=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "Vm0VBL9vWw4",
-                "publish": "2026-12-28T01:58:21Z"
-            },
-            {
-                "channelId": "UCvovUYP0FNGiZ2GbjPr-Aag",
-                "channelTitle": "\uc774\ub807\uac8c \uce58\uace0\uc57c \ub9cc\ub2e4",
-                "title": "\ub9e5\uae38\ub85c\uc774\uac00 \uc548 \uc5ce\uc5b4 \uce58\ub294 \uc774\uc720, \uc624\ub978\ud314\uafc8\uce58 | \uc2ac\ub77c\uc774\uc2a4\uac00 \uacc4\uc18d \ub09c\ub2e4\uba74",
-                "thumbnails": "https://i.ytimg.com/vi/aChWxRRg410/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/taCjsXOpVh2mbY8YHcNJC6E_RxON-3AVpHCyYujqdW7hgs0Jj8Lmlv4E4ZdZ230IQ4fcp3N4Oo4=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "aChWxRRg410",
-                "publish": "2026-12-28T01:09:28Z"
-            },
-            {
-                "channelId": "UCpAVQEZ56ugBmc0L0lErftg",
-                "channelTitle": "\uc724\ub2ec\uc790",
-                "title": "\uace8\ud504\uc2a4\uc719 \uace8\ub9b0\uc774\uace8\ud504\uc5f0\uc2b5 \uae30\ub85d #\uace8\ud504\uc2a4\uc719 #\uace8\ud504\uc5f0\uc2b5 #\uace8\ub9b0\uc774",
-                "thumbnails": "https://i.ytimg.com/vi/1XH9oU-Kj40/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/COTRxOG_oOXs9dJNRDDQjjzubi_5FKMGmyKZKavRGgnB4j1gCxuu10HBRsCfRuoOia11RKh4=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "1XH9oU-Kj40",
-                "publish": "2026-12-28T01:00:23Z"
-            },
-            {
-                "channelId": "UCQKCRUesv_3njz0b9fw7Sgw",
-                "channelTitle": "\uc2a4\uc719\ub2e8\uc18d\ubc18",
-                "title": "\u26f3 \uc138\uacc4 1\uc704 \uc170\ud50c\ub7ec\uac00 \uc544\uc774\uc5b8\uc744 \uc774\ub807\uac8c \uce5c\ub2e4\uace0? \ud30c\ub780 \ud0c4\ub3c4\uc120 \ubbf8\ucce4\ub2e4",
-                "thumbnails": "https://i.ytimg.com/vi/lRbrvwkO0Kc/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/UoOJ--Xkjevd6k_o8j0SpEztZo-hHivDTx9ViYyUUVvPHEU3BbeVhzDQwRdliuwVHft3TR62WQ=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "lRbrvwkO0Kc",
-                "publish": "2026-12-28T00:50:59Z"
-            },
-            {
-                "channelId": "UC5SSYpxW5sNuIGYAPWfBwyw",
-                "channelTitle": "\ucd0c\uac1c\uad6c\ub9ac \uace8\ud504",
-                "title": "\ub4dc\ub77c\uc774\ubc84\ub294 \uc77c\ub2e8 \uc0b4\uc544\uc57c\uc8e0~ \u314b #golf #\ub4dc\ub77c\uc774\ubc84\uc0f7 #\ub4dc\ub77c\uc774\ubc84\uc2a4\uc719 #driverswing #\uace8\ud504 #\uace8\ub9b0\uc774 #driverswing #\uace8\ud504\uc2a4\uc719",
-                "thumbnails": "https://i.ytimg.com/vi/DjOYfapSzNs/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/bXjnl9ebdBQ614LLjviBM_b4nDbjQXZaKgwG1CH07NijWp4T4xpeK-937ASafr6lp-AuN_Ar=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "DjOYfapSzNs",
-                "publish": "2026-12-28T00:29:51Z"
-            },
-            {
-                "channelId": "UCZC9COXxBFBTK0hnBRCb9QQ",
-                "channelTitle": "\ud504\ub85c\uc2a4\uc719 \ud55c \uc7a5\uba74",
-                "title": "\uc720\ud604\uc8fc \ud504\ub85c\uc758 \uade0\ud615 \uc7a1\ud78c \uace8\ud504 \uc2a4\uc719, \ud53c\ub2c8\uc2dc \ub4a4 \uc774\uc5b4\uc9c4 \ud658\ud55c \ubbf8\uc18c #\uc720\ud604\uc8fc #KLPGA #\ud53c\ub2c8\uc2dc",
-                "thumbnails": "https://i.ytimg.com/vi/BrKWdY7ycAo/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/Cu-_OI76-Hmi1QIQxl84Z-ZWNYqnvb5HBzXguMxKRGYLXTeIl5Auioj3bQ6QlC9izpPVmezxnQ=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "BrKWdY7ycAo",
-                "publish": "2026-12-28T00:28:34Z"
-            },
-            {
-                "channelId": "UCngwEMYBc-Usy_OBefJebHg",
-                "channelTitle": "\uc2e0\ubc14\ub78c\ub808\ud3ec\uce20",
-                "title": "\uaca8\uc6b8 \uace8\ud504 \uc2a4\uc719 \ud301, \ud798 \ube7c\ub294 3\uac00\uc9c0 #shorts",
-                "thumbnails": "https://i.ytimg.com/vi/cOBoH_T7-lY/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/g9TaQL020F3rnBa919nXpNNHrTZtzjJqnPfLFqRfwh5pQZlKDsvqgCcrx1C8r-TynvlTTcmzVvA=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "cOBoH_T7-lY",
-                "publish": "2026-12-28T00:00:28Z"
-            },
-            {
-                "channelId": "UCxqZjhtVwl6C3eTwOdJjbkg",
-                "channelTitle": "\uace8\ud504\ud558\uc790",
-                "title": "\u25a0\ubc15\ucc28\ubbfc\uace8\ud504\uc544\uce74\ub370\ubbf8 #\uace8\ud504 #\uace8\ud504\uc2a4\uc719 #\uace8\ud504\ub808\uc2a8 #\ubc15\ucc28\ubbfc\uace8\ud504\uc544\uce74\ub370\ubbf8 #\ubc00\ub9ac\ud1a0\ud53c\uc544\uace8\ud504\uc5f0\uc2b5\uc7a5 #\uc704\ub840\uace8\ud504\ub808\uc2a8 #\uac15\ub0a8\uace8\ud504\ub808\uc2a8 #\ub354\ub808\uc778\uc9c0\uace8\ud504\uc5f0\uc2b5\uc7a5 #\uc8fc\ub2c8\uc5b4\uace8\ud504\ub808\uc2a8",
-                "thumbnails": "https://i.ytimg.com/vi/YReTJ1fyVS0/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/n-8epZr6v_cEFSH26teRJxZQ9zGHhpriwvJ7Wwq1zt39728lZtfs38R--SMhe5Wrgawa-lWLew=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "YReTJ1fyVS0",
-                "publish": "2026-12-27T23:53:02Z"
-            },
-            {
-                "channelId": "UC-Iyd8DU1rQfyU36KvwN1xg",
-                "channelTitle": "\ud301\uace8 - \ubc14\ub85c \uc4f0\ub294 \uace8\ud504 \ud301",
-                "title": "\ub4dc\ub77c\uc774\ubc84 \uacf5 \uc704\uce58, \uc774 \uc21c\uc11c\ub9cc \ubc14\uafb8\uba74 \uc800\uc808\ub85c \ub9de\uc2b5\ub2c8\ub2e4",
-                "thumbnails": "https://i.ytimg.com/vi/JNpD28qKN2U/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/T5WTnQOL-ILioGhkOs68hTF3HoT_ORHrA5lSeupknVV0GbDHJuDzk77fnK8ZL8BE-RFjth_fzQ=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "JNpD28qKN2U",
-                "publish": "2026-12-27T23:46:18Z"
-            },
-            {
-                "channelId": "UCJzQDhdYt416Eu_UPpxqs4A",
-                "channelTitle": "\ud22d\uc2a4\uc7a5\uc778 \uc815\uc6a9\ud6c8",
-                "title": "\ud314\uafc8\uce58\ub294 \ubc30\uaf3d\ucabd\uc73c\ub85c \ub4e4\uc5b4\uc624\uc138\uc694! #\uace8\ud504 #\uace8\ud504\uc2a4\uc719 #\uace8\ud504\ub808\uc2a8 #\uace8\ud504\ud301 #golf #golfswing #golflesson #golftips",
-                "thumbnails": "https://i.ytimg.com/vi/oAbbDGoo1Ek/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/9Ju_2UnslyvmeSU-POjYhV23S7f9G6Fi_JWH15y00VL1-Bqq8QRPvpWpKoymr9tDq6Yj-joovgw=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "oAbbDGoo1Ek",
-                "publish": "2026-12-27T23:29:45Z"
-            },
-            {
-                "channelId": "UCwBbxyAiAow6pYhppTXj4Zw",
-                "channelTitle": "\ucfe0\ub2c8\uace8\ud504",
-                "title": "[2026KLPGA] \uc7a5\uc218\uc5f0 \ub4dc\ub77c\uc774\ubc84\uc2a4\uc719 #golf #golfswing #\uace8\ud504 #\uace8\ud504\uc2a4\uc719 #\uc5ec\uc790\uace8\ud504 #\uc5ec\uc790\uace8\ud504\uc2a4\uc719 #\uc218\uc6d0cc",
-                "thumbnails": "https://i.ytimg.com/vi/mkxNllKulBs/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/GkwERtEu_n0BDu_xouJZJXVPSqeOpGD7YMaiRPQaQmxiKqfTE2Pg4rqI0GtvbhDbGlO77PFQ=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "mkxNllKulBs",
-                "publish": "2026-12-27T23:25:24Z"
+                "videoId": "UfQG5e4VVIo",
+                "publish": "2026-12-29T02:30:23Z"
             }
         ]
     },
@@ -748,6 +712,15 @@
         "subTitle": "(20)",
         "videoList": [
             {
+                "channelId": "UCkpipGiAhyx_s9Wo3lGkvXQ",
+                "channelTitle": "\uacc4\ub780\ube75\ud2f0\uc6d0",
+                "title": "\ud0c1\uc7ac\ud6c8 vs \uc7a5\ub3d9\ubbfc, \uace8\ud504\ucc44 \ud558\ub098 \uace0\ub974\ub294\ub370 \uc65c \uc2f8\uc6cc\uc694\u314b\u314b",
+                "thumbnails": "https://i.ytimg.com/vi/KHdfVvApVgw/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/muiQncV_jvHRY92bBV_7a71g2TW9v2ejUn1oUifrrshRg3GK5Bca8UCbqssfStqdsuyF6NIxW7s=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "KHdfVvApVgw",
+                "publish": "2026-12-28T10:00:39Z"
+            },
+            {
                 "channelId": "UC3iwxmcBGVkYYuaQc3Q6snA",
                 "channelTitle": "\uc2a4\ud1a0\ub9ac\ube75 StoryBbang",
                 "title": "\ud0c1\uc7ac\ud6c8\uc774 \uce90\ub514\ub0d0\uace0 \ub180\ub9b0 \ud574\uc124\uc790\ud55c\ud14c \ub531 \uac78\ub9b0 \uc21c\uac04 \u314b\u314b | \uc2a4\ud1a0\ub9ac\ube75 11",
@@ -779,7 +752,7 @@
                 "channelTitle": "\uc7bc\uca08\ub530",
                 "title": "\ud0c1\uc7ac\ud6c8\u00b7\uc7a5\ub3d9\ubbfc \ub808\uc804\ub4dc \uc785\ub2f4\uff5c\uace8\ud504\uc7a5\uc5d0\uc11c\ub3c4 \ub05d\ub098\uc9c0 \uc54a\ub294 \uc2e0\uacbd\uc804 #\uc608\ub2a5 #\ucf54\ubbf8\ub514",
                 "thumbnails": "https://i.ytimg.com/vi/vKHpU2DsEu0/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/7uCTmSR01eUgG87XRVyane1bzIf1VtLkfQjycnT3Voe8aWKBdXhtmOSL6PhUJzSGQEZ_ONmpjQ=s88-c-k-c0x00ffffff-no-rj",
+                "profileUrl": "https://yt3.ggpht.com/Q5KMMtmqcwod-I6GG9BH_4MvS69hjnaXcHZpz8C1FqsiDsgEATF5ypky8jJqJOquPRx1_E0fXqs=s88-c-k-c0x00ffffff-no-rj",
                 "videoId": "vKHpU2DsEu0",
                 "publish": "2026-12-25T09:00:01Z"
             },
@@ -863,15 +836,6 @@
                 "profileUrl": "https://yt3.ggpht.com/mgzHnswWqycd-k-TQjt1WWvEsPzDWDbI0N_bIlNqLjyYrDgbnolY4F0ZR2OaaS-VSdTuNsRwjA=s88-c-k-c0x00ffffff-no-rj",
                 "videoId": "wH0Be79HjQw",
                 "publish": "2026-12-21T08:45:31Z"
-            },
-            {
-                "channelId": "UCJH6fZXV7iksIl1YG7pe2Yg",
-                "channelTitle": "\ud504\uace8\ud504",
-                "title": "\ud37c\ud130 \ubc14\uafb8\uace0 \ud3ed\ub9dd \ub098\ub77d \uac00\ub294 \uace8\ud504 \uc778\uc0dd",
-                "thumbnails": "https://i.ytimg.com/vi/0vGnfYYPbBs/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/mp-40ho5X9USSME_1B3aSeGDDtrueRcF2IlVJXLnyiGbDMfMfNZgaMLduAqRNbQLTQipN5bk=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "0vGnfYYPbBs",
-                "publish": "2026-12-19T16:04:47Z"
             },
             {
                 "channelId": "UCc6JBnh8eMKVKIsm8I9HI-w",
@@ -1122,6 +1086,15 @@
             {
                 "channelId": "UCUXDKiEsZH9Kcad-hksAK7g",
                 "channelTitle": "\ud64d\uc778\uaddc \uace8\ud504TV",
+                "title": "\uac15\ub825\ud55c \uc6b0\uc2b9\ud6c4\ubcf4 \ubc30\uacbd\uc740 \ud504\ub85c #shorts #golf #\uace8\ud504",
+                "thumbnails": "https://i.ytimg.com/vi/M4gJcUPUY7I/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/dn3lcIMQwFSEwBlKJU8GQNXCE7XgZcsbvemJoHkmOpUb1V3ZBdo7Pt0mh-v3sutOh7j0YoEt=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "M4gJcUPUY7I",
+                "publish": "2026-12-29T02:45:12Z"
+            },
+            {
+                "channelId": "UCUXDKiEsZH9Kcad-hksAK7g",
+                "channelTitle": "\ud64d\uc778\uaddc \uace8\ud504TV",
                 "title": "\ud504\ub85c\ub4e4\ub3c4 \uac70\ub9ac \uc870\uc808\uc774 \uc548 \ub41c\ub2e4! \ub9e4\uc11c\uc6b4 \ubc14\ub2f7\ubc14\ub78c\uc758 \uc704\ub825!! \ud83c\udf2a\ufe0f\u26f3 #shorts #golf #\uace8\ud504",
                 "thumbnails": "https://i.ytimg.com/vi/361Ozzd471g/mqdefault.jpg",
                 "profileUrl": "https://yt3.ggpht.com/dn3lcIMQwFSEwBlKJU8GQNXCE7XgZcsbvemJoHkmOpUb1V3ZBdo7Pt0mh-v3sutOh7j0YoEt=s88-c-k-c0x00ffffff-no-rj",
@@ -1289,15 +1262,6 @@
                 "profileUrl": "https://yt3.ggpht.com/dn3lcIMQwFSEwBlKJU8GQNXCE7XgZcsbvemJoHkmOpUb1V3ZBdo7Pt0mh-v3sutOh7j0YoEt=s88-c-k-c0x00ffffff-no-rj",
                 "videoId": "42MARuBBorg",
                 "publish": "2026-12-07T02:45:20Z"
-            },
-            {
-                "channelId": "UCUXDKiEsZH9Kcad-hksAK7g",
-                "channelTitle": "\ud64d\uc778\uaddc \uace8\ud504TV",
-                "title": "\ud328\uc790\ubd80\ud65c\uc804\uc778\ub370...\ub77c\ubca0\uacbd\uc2e0??? [\ud314\ucd08\uc655 \ud328\uc790\ubd80\ud65c\uc804]\u2502\uae40\uc900\ud638, \uad6c\ubcf8\uc2b9, \ub958\uadfc\uc9c0, \uc774\ud2b9, \uc131\ub300\ud604, \uae40\uc131\uc218, \uc2e0\uc218\uc9c0, \ud64d\uc7ac\uacbd\u2502MC : \uc2ec\uc9f1, \ud64d\uc778\uaddc EP.3",
-                "thumbnails": "https://i.ytimg.com/vi/0YLnQ_vizd0/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/dn3lcIMQwFSEwBlKJU8GQNXCE7XgZcsbvemJoHkmOpUb1V3ZBdo7Pt0mh-v3sutOh7j0YoEt=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "0YLnQ_vizd0",
-                "publish": "2026-12-06T09:00:12Z"
             }
         ]
     },
@@ -1305,6 +1269,15 @@
         "title": "\uacf5\ud0dc\ud604TV",
         "subTitle": "(20)",
         "videoList": [
+            {
+                "channelId": "UCSl0dA5QIzNDI94ahnTQYWw",
+                "channelTitle": "\uacf5\ud0dc\ud604TV",
+                "title": "\ub313\uae00 \uc774\ubca4\ud2b8 \uc120\ubb3c \ubcf4\ub0b4\ub4dc\ub9bd\ub2c8\ub2e4",
+                "thumbnails": "https://i.ytimg.com/vi/BozA7ONMfsA/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/dFLFT_-_XCzhTYRgHOcqLZigW8Oqut-ROHtDK5Jwde9BwLXjiL2WaJ-QHZX0aRWzE-_YEqRn9A=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "BozA7ONMfsA",
+                "publish": "2026-12-28T10:00:32Z"
+            },
             {
                 "channelId": "UCSl0dA5QIzNDI94ahnTQYWw",
                 "channelTitle": "\uacf5\ud0dc\ud604TV",
@@ -1475,15 +1448,6 @@
                 "profileUrl": "https://yt3.ggpht.com/dFLFT_-_XCzhTYRgHOcqLZigW8Oqut-ROHtDK5Jwde9BwLXjiL2WaJ-QHZX0aRWzE-_YEqRn9A=s88-c-k-c0x00ffffff-no-rj",
                 "videoId": "6cW-t1M-_z0",
                 "publish": "2026-12-03T09:54:56Z"
-            },
-            {
-                "channelId": "UCSl0dA5QIzNDI94ahnTQYWw",
-                "channelTitle": "\uacf5\ud0dc\ud604TV",
-                "title": "\ud2f0\uc0f7\ub9cc 35\ubc88! \uc774\ubca4\ud2b8\ud640\uc5d0\uc11c \ud32c\uc11c\ube44\uc2a4 \ud574\uc8fc\ub294 \uc218\ud37c\uc2a4\ud0c0 | \uc194\ub85c\ubaac\ucf54\ub4dc \uace8\ud504\ub300\ud68c EP.18",
-                "thumbnails": "https://i.ytimg.com/vi/rIo5ANAgaRM/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/dFLFT_-_XCzhTYRgHOcqLZigW8Oqut-ROHtDK5Jwde9BwLXjiL2WaJ-QHZX0aRWzE-_YEqRn9A=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "rIo5ANAgaRM",
-                "publish": "2026-12-03T09:00:12Z"
             }
         ]
     },
@@ -2052,6 +2016,15 @@
             {
                 "channelId": "UCaZVzqDdG-IPb_zVEsezlJQ",
                 "channelTitle": "\ud504\ub85c\ud5c8\uc11d[Pro Golfer Heo]",
+                "title": "\ub2e4\uc6b4\ube14\ub85c\uc6b0\ub97c \uc544\ubb34\ub9ac \uc5f0\uc2b5\ud574\ub3c4 \uc548 \ub418\ub294 \uc774\uc720\uac00 \uc788\uc2b5\ub2c8\ub2e4",
+                "thumbnails": "https://i.ytimg.com/vi/u4PY8wII10o/mqdefault.jpg",
+                "profileUrl": "https://yt3.ggpht.com/AVGF1VsCKf7-Zn1oYpOYQPp94mzsNypwgb_E0r6XhR8ZDXFaW8WrKdAg5h1Nts5SU-5xmBjZcA=s88-c-k-c0x00ffffff-no-rj",
+                "videoId": "u4PY8wII10o",
+                "publish": "2026-12-28T09:00:00Z"
+            },
+            {
+                "channelId": "UCaZVzqDdG-IPb_zVEsezlJQ",
+                "channelTitle": "\ud504\ub85c\ud5c8\uc11d[Pro Golfer Heo]",
                 "title": "\uc544\uc774\uc5b8 \uace0\uc218\uac00 \ub418\uace0 \uc2f6\ub2e4\uba74 \ub2f9\uc7a5 '\uc774\uac83'\ubd80\ud130 \ubc14\uafb8\uc138\uc694",
                 "thumbnails": "https://i.ytimg.com/vi/-y20QU-AYLM/mqdefault.jpg",
                 "profileUrl": "https://yt3.ggpht.com/AVGF1VsCKf7-Zn1oYpOYQPp94mzsNypwgb_E0r6XhR8ZDXFaW8WrKdAg5h1Nts5SU-5xmBjZcA=s88-c-k-c0x00ffffff-no-rj",
@@ -2219,15 +2192,6 @@
                 "profileUrl": "https://yt3.ggpht.com/AVGF1VsCKf7-Zn1oYpOYQPp94mzsNypwgb_E0r6XhR8ZDXFaW8WrKdAg5h1Nts5SU-5xmBjZcA=s88-c-k-c0x00ffffff-no-rj",
                 "videoId": "bkPXlKvLx5k",
                 "publish": "2026-12-09T09:00:05Z"
-            },
-            {
-                "channelId": "UCaZVzqDdG-IPb_zVEsezlJQ",
-                "channelTitle": "\ud504\ub85c\ud5c8\uc11d[Pro Golfer Heo]",
-                "title": "\ub871\uc544\uc774\uc5b8\uc740 \uc774\uac83\ub9cc \uae30\uc5b5\ud558\uc138\uc694",
-                "thumbnails": "https://i.ytimg.com/vi/jZt-oveq9k4/mqdefault.jpg",
-                "profileUrl": "https://yt3.ggpht.com/AVGF1VsCKf7-Zn1oYpOYQPp94mzsNypwgb_E0r6XhR8ZDXFaW8WrKdAg5h1Nts5SU-5xmBjZcA=s88-c-k-c0x00ffffff-no-rj",
-                "videoId": "jZt-oveq9k4",
-                "publish": "2026-12-08T09:00:36Z"
             }
         ]
     },
